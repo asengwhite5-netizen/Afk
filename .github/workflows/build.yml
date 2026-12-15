@@ -7,6 +7,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Ekstrak source
+        run: unzip -o afkbot-source.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
